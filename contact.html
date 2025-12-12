@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Vakantie Spanje</title>
+    <link rel="icon" type="image/png" href="images/logo-spain.png">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/destinations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav-main">
+                <div class="logo-container">
+                    <a href="index.html"><img src="images/logo-spain.png" alt="Vakantie Spanje logo" class="logo"></a>
+                </div>
+                <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item has-dropdown">
+                        <span class="nav-link">Bestemmingen</span>
+                        <ul class="dropdown">
+                            <li><a href="bestemmingen/barcelona.html" class="dropdown-link">Barcelona</a></li>
+                            <li><a href="bestemmingen/zaragoza.html" class="dropdown-link">Zaragoza</a></li>
+                            <li><a href="bestemmingen/bilbao.html" class="dropdown-link">Bilbao</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="planning.html" class="nav-link">Planning</a></li>
+                    <li class="nav-item"><a href="activiteiten.html" class="nav-link">Activiteiten</a></li>
+                    <li class="nav-item active"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="contact-hero-overlay">
+                <h1>Neem contact met ons op</h1>
+                <p>Vragen over onze roadtrip of wil je zelf tips voor jouw route? Stuur ons een bericht!</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <section class="contact-simple">
+                <h2>Contactgegevens</h2>
+                <p><strong>E-mail:</strong> <a href="mailto:meijer.jarno@gmail.com" class="inline-link">meijer.jarno@gmail.com</a></p>
+                <p><strong>Adres:</strong> Chopinlaan 2E5, 1411HN Naarden<br>
+                <div class="contact-mini-map">
+                    <iframe title="Kaart Naarden adres" src="https://www.google.com/maps?q=Chopinlaan+2E5+Naarden&output=embed" loading="lazy"></iframe>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <form class="contact-form fancy" action="https://jkorpela.fi/cgi-bin/echo.cgi" method="post">
+                    <h2>Stuur ons een bericht</h2>
+                    <p class="form-intro">Vertel ons waar je naartoe wilt of wat je wilt weten. We denken graag mee!</p>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Naam</label>
+                            <input type="text" id="name" name="name" placeholder="Jouw naam" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="naam@voorbeeld.nl" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Telefoonnummer (optioneel)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="06 12345678">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Onderwerp</label>
+                            <input type="text" id="subject" name="subject" placeholder="Bijv. Tips voor Bilbao" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Bericht</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Schrijf hier je vraag of idee..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Verstuur bericht</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Over ons</h4>
+                    <p>Hallo! Wij zijn Jarno en Carola. Tijdens onze reis van Italië naar Spanje hebben we in vier dagen prachtige plekken ontdekt — van het levendige Barcelona tot het kunstzinnige Bilbao. Op deze website delen we onze ervaringen, tips en mooiste momenten. Geniet mee van onze reis!</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigatie</h4>
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="bestemmingen/barcelona.html">Barcelona</a></li>
+                        <li><a href="bestemmingen/zaragoza.html">Zaragoza</a></li>
+                        <li><a href="bestemmingen/bilbao.html">Bilbao</a></li>
+                        <li><a href="planning.html">Planning</a></li>
+                        <li><a href="activiteiten.html">Activiteiten</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><strong>Adres:</strong><br>Chopinlaan 2E5<br>1411HN Naarden</p>
+                    <p><strong>Email:</strong><br><a href="mailto:meijer.jarno@gmail.com" class="footer-link">meijer.jarno@gmail.com</a></p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/jarnonraj12" target="_blank" rel="noopener" class="social-link">Instagram</a>
+                    </div>
+                    <a href="contact.html" class="btn-more">Neem contact op</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Vakantie Spanje. Alle rechten voorbehouden.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

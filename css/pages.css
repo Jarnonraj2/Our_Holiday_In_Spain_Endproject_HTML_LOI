@@ -1,0 +1,325 @@
+/* Hero op barcelona.html */
+.barcelona-hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../images/sagrada-familia3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Hero op zaragoza.html */
+.zaragoza-hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/zaragoza-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Hero op bilbao.html */
+.bilbao-hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/bilbao-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.planning-cards,
+.planning-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: calc(var(--spacing-unit) * 3);
+    margin: calc(var(--spacing-unit) * 4) 0;
+    align-items: stretch;
+}
+
+/* Hero op planning.html */
+.planning-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/planning-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Hero op activiteiten.html */
+.activities-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/activiteiten-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.cost-table-wrapper {
+    overflow-x: auto;
+    margin: calc(var(--spacing-unit) * 4) 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.cost-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 0.95rem;
+}
+
+.cost-table thead {
+    background: var(--color-primary);
+    color: white;
+}
+
+.cost-table th {
+    padding: calc(var(--spacing-unit) * 2);
+    text-align: left;
+    font-weight: 600;
+    font-family: var(--font-heading);
+}
+
+.cost-table tbody tr {
+    border-bottom: 1px solid var(--color-border);
+    transition: background 0.2s ease;
+}
+
+.cost-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+.cost-table tbody tr.total-row {
+    background: #f5f5f5;
+    font-weight: 600;
+    border-top: 3px solid var(--color-primary);
+}
+
+.cost-table tbody tr.total-row:hover {
+    background: #f5f5f5;
+}
+
+.cost-table td {
+    padding: calc(var(--spacing-unit) * 2);
+}
+
+.cost-table td:first-child {
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.cost-table td:nth-child(3),
+.cost-table td:nth-child(4) {
+    font-weight: 500;
+    text-align: left;
+}
+
+/* Gele kosten box */
+.cost-summary {
+    background: linear-gradient(135deg, #f9d649 0%, #ffcc33 45%, #ffb300 100%);
+    color: #222;
+    padding: calc(var(--spacing-unit) * 4);
+    border-radius: 12px;
+    text-align: center;
+    margin-top: calc(var(--spacing-unit) * 4);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.cost-summary h3 {
+    color: #222;
+    font-size: 2rem;
+    margin-bottom: calc(var(--spacing-unit) * 2);
+}
+
+.cost-summary p {
+    font-size: 1.2rem;
+    margin-bottom: calc(var(--spacing-unit) * 1);
+}
+
+.cost-summary .cost-note {
+    font-style: italic;
+    font-size: 1rem;
+    margin-top: calc(var(--spacing-unit) * 2);
+    opacity: 0.9;
+}
+
+/* Hero op contact.html */
+.contact-hero {
+    position: relative;
+    height: 65vh;
+    min-height: 480px;
+    width: 100%;
+    overflow: hidden;
+    border-bottom: 6px solid #000000;
+    background: #222 center/cover no-repeat;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../images/barcelona-map.jpg");
+}
+
+.contact-hero-overlay {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.contact-hero-overlay h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: calc(var(--spacing-unit) * 2);
+}
+
+.contact-hero-overlay p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    line-height: 1.5;
+}
+
+.contact-form-section {
+    margin-bottom: calc(var(--spacing-unit) * 8);
+}
+
+.contact-form.fancy {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    box-shadow: 0 12px 45px -10px rgba(0,0,0,0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-form.fancy::before {
+    content: "";
+    position: absolute;
+    top: -40%;
+    right: -40%;
+    width: 80%;
+    height: 160%;
+    background: transparent;
+    transform: rotate(25deg);
+    pointer-events: none;
+}
+
+.contact-form.fancy h2 {
+    font-size: 2rem;
+    margin-bottom: calc(var(--spacing-unit) * 2);
+}
+
+.form-intro {
+    margin-bottom: calc(var(--spacing-unit) * 3);
+    color: var(--color-text-light);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: calc(var(--spacing-unit) * 3);
+}
+
+.form-group {
+    margin-bottom: calc(var(--spacing-unit) * 3);
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: calc(var(--spacing-unit) * 1);
+    font-size: 0.9rem;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    color: var(--color-text-light);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: calc(var(--spacing-unit) * 1.5) calc(var(--spacing-unit) * 2);
+    border: 2px solid #e5e5e5;
+    border-radius: 12px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    resize: vertical;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(255,75,31,0.15);
+    background: #fff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999;
+}
+
+.contact-mini-map {
+    margin-top: calc(var(--spacing-unit) * 3);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px -5px rgba(0,0,0,0.25);
+    position: relative;
+}
+
+.contact-mini-map iframe {
+    width: 100%;
+    height: 250px;
+    border: 0;
+    display: block;
+    filter: saturate(1.1) contrast(1.05);
+}
+
+.video-section {
+    margin: calc(var(--spacing-unit) * 6) 0;
+}
+
+.video-section h2 {
+    text-align: center;
+    margin-bottom: calc(var(--spacing-unit) * 4);
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: calc(var(--spacing-unit) * 3);
+}
+
+.video-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.video-card .video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+}
+
+.video-card .video-wrapper iframe,
+.video-card .video-wrapper video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-card h3 {
+    padding: calc(var(--spacing-unit) * 2);
+    text-align: center;
+    background: #f9f9f9;
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--color-primary);
+}
+

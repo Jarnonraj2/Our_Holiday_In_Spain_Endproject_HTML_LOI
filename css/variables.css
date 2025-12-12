@@ -1,0 +1,79 @@
+:root {
+    --color-primary: #c60b1e;
+    --color-text: #333;
+    --color-border: #E0E0E0;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+    --spacing-unit: 8px;
+    --diary-thumb-height: 330px;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--color-text);
+    background: white;
+}
+
+
+section {
+    border-bottom: 2px solid #000000;
+    padding-bottom: calc(var(--spacing-unit) * 4);
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-unit);
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    margin-bottom: calc(var(--spacing-unit) * 2);
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+h3 {
+    font-size: clamp(1.25rem, 3vw, 2rem);
+}
+
+/* Fade-in animatie */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Te animeren elementen */
+h1, h2, h3, h4, .timeline-item, .destination-card, .info-card, main p, main li {
+    opacity: 0;
+}
+
+/* Animate class */
+.animate {
+    animation: fadeInUp 0.4s ease-out forwards;
+}
